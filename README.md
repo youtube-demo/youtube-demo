@@ -1,6 +1,6 @@
 ## About Me
 
-Hi I'm Bilgehan Zeki Özaytaç
+Hi I'm Bilgehan Zeki Özaytaç, Bursa Teknik Üniversitesi
 
 ## My Skills
 
