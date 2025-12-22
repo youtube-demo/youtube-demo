@@ -3,6 +3,7 @@
 Hi I'm Bilgehan Zeki Özaytaç, Bursa Teknik Üniversitesi
 
 ## My Skills
+Python
 
 <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff"> 
 <img src="https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white"> 
